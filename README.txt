@@ -1,0 +1,1 @@
+para usar o keylogger é necessario 3 bibliotecas Python, sendo elas; pynput, psutil e keyboard
